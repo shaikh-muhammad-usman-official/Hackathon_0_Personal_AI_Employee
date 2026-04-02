@@ -1,0 +1,25 @@
+.git
+.github
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+node_modules
+.next
+.env
+*.log
+logs/
+history/
+kiro-openai-gateway/
+docs/
+specs/
+skills/
+*.md
+!README.md
+# Never include secrets
+AI_Employee_Vault/Watchers/credentials/
+AI_Employee_Vault/Watchers/.linkedin_session/
+AI_Employee_Vault/Watchers/.whatsapp_session/
+AI_Employee_Vault/Watchers/*.png
+AI_Employee_Vault/.processed_*
